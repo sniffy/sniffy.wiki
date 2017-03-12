@@ -27,6 +27,8 @@
 1. `mvn clean deploy -Psonatype-oss-release` - if it doesn't work build artifacts (`$ mvn clean package gpg:sign -Psonatype-oss-release`) and make a release manually as described [here](http://central.sonatype.org/pages/manual-staging-bundle-creation-and-deployment.html#bundle-creation). Or try a VPN
 1. `git hf release finish <VERSION>`
 1.  Bump version in `pom.xml` of **ALL** modules
+1.  Bump version in `Constants.java`
+1.  Bump version in `SniffyServlet.java`
 1. `mvn clean install`
 1. `git commit -am 'Version bumped to <VERSION+1>-SNAPSHOT'`
 1. `git push`
