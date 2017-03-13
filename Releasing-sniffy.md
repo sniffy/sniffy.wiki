@@ -18,6 +18,7 @@
 ## sniffy
 
 1. `git hf release start <VERSION>`
+1. Update release notes
 1. Update sniffy UI version in `pom.xml`
 1. Remove SNAPSHOT from version in `pom.xml` of **ALL** modules and in `SnifferServlet.java`
 1. `mvn clean test package javadoc:javadoc`
