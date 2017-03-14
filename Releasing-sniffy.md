@@ -28,6 +28,7 @@
 1. `mvn clean deploy -Psonatype-oss-release` - if it doesn't work build artifacts (`$ mvn clean package gpg:sign -Psonatype-oss-release`) and make a release manually as described [here](http://central.sonatype.org/pages/manual-staging-bundle-creation-and-deployment.html#bundle-creation). Or try a VPN
 1. `git hf release finish <VERSION>`
 1.  Upload release binaries to [bintray](https://bintray.com/sniffy/sniffy/sniffy/new/version)
+1. Make a new [release on GitHub](https://github.com/sniffy/sniffy/releases)
 1.  Bump version in `pom.xml` of **ALL** modules
 1.  Bump version in `Constants.java`
 1.  Bump version in `SniffyServlet.java`
