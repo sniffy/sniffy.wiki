@@ -45,3 +45,9 @@
 1. Bump version in `pom.xml`
 1. `git commit -am 'Version bumped to <VERSION+1>-SNAPSHOT'`
 1. `git push`
+
+## sniffyio.github.io
+
+1. Extract `sniffy-documentation-<VERSION>-documentation.zip` to `docs/latest` folder
+1. `git commit -am 'Documentation updated to <VERSION+1>-SNAPSHOT'`
+1. `git push`
