@@ -44,9 +44,6 @@
 1. `mvn clean install`
 1. `docker build -t sniffyio/sniffy-demo:<VERSION> .`
 1. `docker push sniffyio/sniffy-demo:<VERSION>`
-1. Bump version in `pom.xml`
-1. `git commit -am 'Version bumped to <VERSION+1>-SNAPSHOT'`
-1. `git push`
 
 ## sniffyio.github.io
 
