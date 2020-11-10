@@ -1,1 +1,0 @@
-Documentation has moved to [http://sniffy.io/docs/latest/](http://sniffy.io/docs/latest/)
