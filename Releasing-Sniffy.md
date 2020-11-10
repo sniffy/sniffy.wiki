@@ -5,11 +5,11 @@
 1. `grunt`
 1. `git commit -am 'version bumped to <VERSION>'`
 1. `git push`
-1. Wait for successful [Travis build](https://travis-ci.org/sniffy/sniffy-ui)
+1. Wait for successful [build](https://github.com/sniffy/sniffy-ui/actions?query=workflow%3A%22Build+without+deploy%22)
 1. `mvn clean install`
 1. `git hf release finish <VERSION>`
 1. `mvn clean deploy`
-1. Go to [Sonatype OSS Nexus](https://oss.sonatype.org/) close and release the iosniffy repository
+1. Go to [GitHub Sniffy UI releases](https://github.com/sniffy/sniffy-ui/releases) and create a release
 1. Bump version in `package.json` and `pom.xml`
 1. `grunt`
 1. `git commit -am 'Version bumped to <VERSION+1>-SNAPSHOT'`
